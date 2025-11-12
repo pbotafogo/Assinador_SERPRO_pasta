@@ -1,0 +1,11 @@
+# Dependências do Assinador SERPRO
+# Instalação: pip install -r requirements.txt
+
+# WebSocket para comunicação com o assinador
+websockets==12.0
+
+# Processamento de PDF
+PyMuPDF==1.23.8
+
+# Processamento de imagens para compressão
+Pillow==10.1.0
